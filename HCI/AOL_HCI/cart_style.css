@@ -1,0 +1,177 @@
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+  background-color: #fff;
+  color: #1a1a1a;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.logo {
+  position: relative;
+  top: -20px;
+  color: var(--Dark, #000);
+  font-family: Inter;
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.logo img {
+  height: 60px;
+  position: relative;
+  top: 11px;   
+  left: 20px; 
+}
+
+nav a {
+  margin: 0 30px;
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 540;
+  font-size: 20px;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+main {
+  padding: 60px 40px;
+}
+
+h1{
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+thead {
+  text-align: left;
+  color: #888;
+  font-size: 14px;
+}
+
+th, td {
+  padding: 20px;
+  vertical-align: middle;
+}
+
+tr.cart-item {
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.product-info {
+  display: flex;
+  align-items: center;
+}
+
+.product-info img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.product-name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.size {
+  font-size: 14px;
+  color: #555;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantity-control button {
+  padding: 5px 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  color: #888;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.total-section {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total-section .total-label {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.total-section .total-value {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.order-now {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.order-now button {
+  background-color: #1e2a57;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  header .logo{
+    position: relative;
+    right: 20px;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 0 10px;
+  }
+
+}

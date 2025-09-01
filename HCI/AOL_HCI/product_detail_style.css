@@ -1,0 +1,195 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+  color: #000;
+  margin-bottom: auto;
+}
+
+.detail-container {
+  display: flex;
+  flex-wrap: nowrap;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.product-image {
+  flex: 1;
+  background-color: #E8E4E0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.back-button {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  z-index: 10;
+}
+
+.back-button img {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.product-image img {
+  width: 80%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.product-info {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand {
+  font-size: 14px;
+  color: #666;
+}
+
+h1 {
+  margin: -15px 0;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 21px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 120%;
+}
+
+h3 {
+  margin-bottom: -10px;
+  font-size: 21px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 120%;
+}
+
+.product-info p {
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  color: #8F8F8F;
+}
+
+.size-section {
+  margin: 40px 0;
+}
+
+.size-options {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.size-btn {
+  padding: 8px 16px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.size-btn.active {
+  background-color: black;
+  color: white;
+  border-color: black;
+}
+
+.quantity-section {
+  margin-bottom: 50px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.quantity-control button {
+  padding: 6px 14px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.quantity-control input {
+  width: 40px;
+  text-align: center;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  padding: 5px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 50px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background-color: black;
+  color: white;
+  border: none;
+}
+
+.btn.outline {
+  border: 1px solid black;
+  background-color: transparent;
+}
+
+@media screen and (max-width: 768px) {
+  .detail-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .product-image {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .product-image img {
+    width: 100%;
+    max-width: none;
+    border-radius: 10px;
+  }
+
+  .product-info {
+    padding: 30px 20px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: 250px;
+    text-align: center;
+  }
+}

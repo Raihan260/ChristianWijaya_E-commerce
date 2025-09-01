@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+  color: #1a1a1a;
+  background-color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.logo {
+  position: relative;
+  top: -20px;
+  color: var(--Dark, #000);
+  font-family: Inter;
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.logo img {
+  height: 60px;
+  position: relative;
+  top: 11px;
+  left: 20px;
+}
+
+nav a {
+  margin: 0 30px;
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 540;
+  font-size: 20px;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+.hero video {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.product-section {
+  padding: 60px 80px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  border: 1px solid #aaa;
+  border-radius: 30px;
+  padding: 5px 10px;
+  background-color: #fff;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.search-bar img {
+  width: 20px;
+  height: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px 10px;
+  padding: 40px 40px;
+  justify-items: center;
+}
+
+.product-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 240px;
+}
+
+.product-card {
+  width: 110%;
+  height: 340px;
+  background-color: #E8E4E0;
+  border-radius: 5px;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-card img {
+  max-width: 110%;
+  max-height: 120%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-name {
+  font-weight: bold;
+  font-size: 16px;
+  margin: 10px 0 2px 0;
+}
+
+.product-price {
+  color: #555;
+  font-size: 14px;
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  header .logo{
+    position: relative;
+    right: 20px;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 0 10px;
+  }
+
+}

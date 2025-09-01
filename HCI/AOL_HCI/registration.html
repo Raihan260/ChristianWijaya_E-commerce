@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registration - Christian Wijaya</title>
+  <link rel="stylesheet" href="registration_style.css" />
+</head>
+<body>
+
+  <div class="registration-container">
+    <a href="home.html" class="back-button">
+      <img src="Icon/Back Icon.png" alt="Back">
+    </a>
+
+    <h1>Model Registration Form</h1>
+    
+    <form action="#" method="POST">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" required />
+
+      <label for="gender">Gender</label>
+      <select id="gender" name="gender" required>
+        <option value="">-- Pilih --</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required />
+
+      <h2 class="terms-heading">Terms and Condition</h2>
+      
+      <div class="terms-box">
+        <p>By registering, you agree that:</p>
+        <ul>
+          <li>The information you provide is true and accurate.</li>
+          <li>Your personal data will be used for administrative and event communication purposes.</li>
+          <li>You grant Christian Wijaya permission to use collected data and photos for promotional activities.</li>
+          <li>Any violation of these terms may result in the cancellation of your participation.</li>
+          <li>Decisions made by Christian Wijaya are final and cannot be contested.</li>
+        </ul>
+      </div>
+
+      <div class="terms">
+        <input type="checkbox" id="terms" name="terms" required />
+        <label for="terms">I agree to the terms and conditions</label>
+      </div>
+
+      <button type="submit">Register Now</button>
+    </form>
+  </div>
+
+  <script src="registration.js"></script>
+</body>
+</html>

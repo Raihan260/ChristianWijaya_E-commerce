@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Detail Produk</title>
+  <link rel="stylesheet" href="product_detail_style.css" />
+</head>
+<body>
+  <div class="detail-container">
+    <div class="product-image">
+      <div class="back-button" onclick="window.location.href='shop.html'">
+        <img src="Icon/Back Icon.png" alt="Back">
+      </div>
+      <img id="productImage" src="" alt="Gambar Produk" />
+    </div>
+    <div class="product-info">
+      <p class="brand">Christian Wijaya</p>
+      <h1 id="productName">Nama Produk</h1>
+      <h2 id="productPrice">$0.00</h2>
+
+      <h3>Description</h3>
+      <p id="productDescription">Deskripsi produk akan muncul di sini.</p>
+
+      <div class="size-section">
+        <label for="size">Size:</label>
+        <div class="size-options" id="sizeOptions">
+          <button class="size-btn">6</button>
+          <button class="size-btn active">8</button>
+          <button class="size-btn">10</button>
+          <button class="size-btn">14</button>
+          <button class="size-btn">18</button>
+          <button class="size-btn">20</button>
+        </div>
+      </div>
+
+      <div class="quantity-section">
+        <label>Quantity</label>
+        <div class="quantity-control">
+          <button id="decrease">-</button>
+          <input type="text" id="quantity" value="1" readonly />
+          <button id="increase">+</button>
+        </div>
+      </div>
+
+      <div class="action-buttons">
+        <button id="addToCartBtn" class="btn primary">Add To Cart</button>
+        <button class="btn outline">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="product_detail.js"></script>
+</body>
+</html>

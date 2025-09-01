@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cart - Christian Wijaya</title>
+  <link rel="stylesheet" href="cart_style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="Icon/Screenshot 2025-05-11 200028-Photoroom.png" alt="Logo CW">
+      Christian Wijaya
+    </div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About Us</a>
+      <a href="cart.html" class="active">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Your Cart</h1>
+
+    <table id="cartTable">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Quantity</th>
+          <th>Price</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="cartItems">
+        
+      </tbody>
+    </table>
+
+    <div class="total-section">
+      <div class="total-label">Total</div>
+      <div class="total-value" id="totalPrice">$0.00</div>
+    </div>
+
+    <div class="order-now">
+      <button>Order Now</button>
+    </div>
+  </main>
+
+  <script src="cart.js"></script>
+</body>
+</html>

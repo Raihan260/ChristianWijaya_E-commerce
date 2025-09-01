@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "nama": "Classic Knit Polo – Beige Pattern",
+    "harga": 39.99,
+    "gambar": "Shirt/brownShirt.png",
+    "deskripsi": "A timeless short-sleeve knit polo with a geometric beige pattern and vintage vibe."
+  },
+  {
+    "id": 2,
+    "nama": "Retro Knit Tee – Cream & Brown",
+    "harga": 42.50,
+    "gambar": "Shirt/creamShirt.png",
+    "deskripsi": "Soft knit t-shirt featuring a ribbed texture and retro contrast collar detailing."
+  },
+  {
+    "id": 3,
+    "nama": "Modern Piqué Polo – Ivory Trim",
+    "harga": 45.00,
+    "gambar": "Shirt/whiteShirt.png",
+    "deskripsi": "Clean and sharp polo shirt made with piqué fabric and minimal black accents."
+  },
+  {
+    "id": 4,
+    "nama": "Textured Open-Collar Shirt – Sand",
+    "harga": 47.99,
+    "gambar": "Shirt/yellowShirt.png",
+    "deskripsi": "Casual open-collar shirt with textured knit fabric in a light sandy tone."
+  },
+  {
+    "id": 5,
+    "nama": "Bomber-Style Cropped Jacket – Dark Cocoa",
+    "harga": 69.99,
+    "gambar": "Shirt/JacketBrown.png",
+    "deskripsi": "Fashion-forward cropped bomber jacket with soft structure and a rich cocoa finish."
+  },
+  {
+    "id": 6,
+    "nama": "Oversized Wool Shirt Jacket – Ash Gray",
+    "harga": 74.50,
+    "gambar": "Shirt/JacketGray.png",
+    "deskripsi": "A warm and relaxed wool-blend shirt jacket with oversized chest pockets and clean silhouette."
+  },
+  {
+    "id": 7,
+    "nama": "Techwear Utility Hoodie – White & Black",
+    "harga": 79.00,
+    "gambar": "Shirt/JacketWhite.png",
+    "deskripsi": "A futuristic hoodie with asymmetrical pockets and modern design inspired by street techwear."
+  },
+  {
+    "id": 8,
+    "nama": "Structured Wool Jacket – Dark Maroon",
+    "harga": 84.99,
+    "gambar": "Shirt/JacketRed.png",
+    "deskripsi": "Minimal yet sharp jacket with classic collar and elegant structure in dark maroon wool."
+  },
+  {
+    "id": 9,
+    "nama": "Tailored Wide-Leg Pants – Black",
+    "harga": 55.00,
+    "gambar": "Shirt/PantsBlack.png",
+    "deskripsi": "High-waisted, wide-leg black trousers with a clean silhouette and soft drape."
+  },
+  {
+    "id": 10,
+    "nama": "Elegant Pleated Pants – Ivory White",
+    "harga": 58.50,
+    "gambar": "Shirt/PantsWhite.png",
+    "deskripsi": "Refined ivory pants with clean lines, center pleats, and modern tailoring."
+  },
+  {
+    "id": 11,
+    "nama": "Utility Cargo Pants – Bone White",
+    "harga": 60.00,
+    "gambar": "Shirt/PantsBrown.png",
+    "deskripsi": "Loose-fit cargo pants with large side pockets and a utilitarian design."
+  },
+  {
+    "id": 12,
+    "nama": "High-Waisted Wide Trousers – Beige",
+    "harga": 57.99,
+    "gambar": "Shirt/PantsCream.png",
+    "deskripsi": "Soft and flowing beige trousers with a wide leg cut and minimalist styling."
+  }
+]
